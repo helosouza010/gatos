@@ -1,0 +1,96 @@
+body{
+    background-color: #ff0000;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilos para o popup */
+
+.overlay{
+     position: fixed; /* Fixa a posição na tela */
+  top: 0; /* Começa do topo */
+  left: 0; /* Começa da esquerda */
+  width: 100%; /* Largura total */
+  height: 100%;/* Altura total */
+  background: rgba(0, 0, 0, 0.7);/* Fundo preto com opacidade */
+  display: flex;/* Usa flexbox para centralizar o popup */
+  justify-content: center;/* Centraliza horizontalmente */
+  align-items: center;/* Centraliza verticalmente */
+  visibility: hidden;/* Inicialmente invisível */
+  z-index: 9999;/* Garante que fique acima de outros elementos */
+
+}
+
+.popup{
+    background-color: #fff;
+    padding: 30px 20px; /* Espaçamento interno */
+    border-radius: 20px; /* Bordas arredondadas */
+    max-width: 320px;/* Largura máxima */
+    width: 80%; /* Largura responsiva */
+    max-height: 90vh; /* Altura máxima */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5); /* Sombra ao redor do popup */
+
+}
+.popup h2 {
+    margin-top: 0; /*remove a margem superior*/
+    color: #000000; /*cor do título*/
+}
+
+  .popup img {
+  top: 10px;
+  max-width: 90%; /*largura maxima queum elemento pode ter*/
+  max-height: 50vh; /* limita a altura da imagem a 50% da altura da viewport */
+  height: auto; /*autura maxima necessaria para acomodar seu conteudo*/
+  border-radius: 10px;
+  margin-bottom: 15px;
+  object-fit: contain;
+  position: relative;
+  }
+
+.popup h3 {
+    margin-top: 0; /*remove a margem superior*/
+    color: #363636; /*cor do título*/
+}
+
+.popup h4 {
+    margin-top: 0; /*remove a margem superior*/
+    color: #999999; /*cor do título*/
+}
+
+
+
+/*fechar*/
+
+.fechar {
+  position: absolute; /*posiciona o botão em relação ao popup*/
+  top: 10px; /*distância do topo*/
+  right: 15px; /*distância da direita*/
+  font-size: 28px; /*tamanho da fonte*/
+  font-weight: bold; /*negrito*/
+  color: #333;
+  cursor: pointer; /*muda o cursor ao passar por cima*/
+}
+
+button{
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #007BFF;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+
+
+
+
+
+
+
+
